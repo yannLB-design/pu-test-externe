@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<script>(function(){var t=Date.parse("2026-12-10T16:15:00+01:00");if(t&&Date.now()>t){document.documentElement.innerHTML='<head><meta charset="utf-8"><meta name="robots" content="noindex"><title>Accès expiré</title></head><body style="font:16px/1.6 Georgia,serif;max-width:32em;margin:18vh auto;padding:0 24px;color:#171916">Cet accès de test a expiré.</body>';}})();</script>
+<meta charset="utf-8">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact · Pierre &amp; Usage</title>
+<meta name="description" content="Contacter un associé de Pierre &amp; Usage.">
+<meta name="robots" content="noindex, nofollow">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preload" href="assets/fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="entete" id="entete">
+  <div class="cadre">
+    <a class="logo" href="index.html" aria-label="Pierre &amp; Usage, accueil">Pierre &amp; Usage</a>
+    <span class="logo-filet" aria-hidden="true"></span>
+    <p class="surtitre logo-mention">Conseil en immobilier d’entreprise</p>
+    <button class="menu-bouton" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Navigation principale"><a href="index.html#expertises">Expertises</a><a href="methode.html">Méthode</a><a href="associes.html">Les associés</a><a href="ressources.html">Ressources</a><a class="bouton petit" href="contact.html" aria-current="page">Contact</a></nav>
+  </div>
+</header>
+<main id="contenu">
+
+<section class="ouv contact-ouv" aria-labelledby="titre"><div class="cadre contact">
+  <div class="contact-texte">
+    <p class="fil surtitre">Contact</p>
+    <h1 id="titre">Parlons de <em>votre situation</em></h1>
+    <p class="chapeau">Laissez vos coordonnées et, si vous le souhaitez, le sujet que vous aimeriez aborder. Un associé vous répond pour convenir d’un échange.</p>
+    <div class="suite"><p class="surtitre">Ensuite</p>
+      <ol><li><span class="n">01</span>Un associé lit votre message.</li><li><span class="n">02</span>Il vous répond pour convenir d’un échange.</li><li><span class="n">03</span>Vous décidez ensuite si vous souhaitez poursuivre. Toute mission est proposée sur devis, selon son périmètre et vos enjeux.</li></ol></div>
+  </div>
+  <div class="contact-form">
+    <p class="simulation" id="simulation">Mode démonstration&nbsp;: ce formulaire ne transmet aucune donnée et rien n’est enregistré.</p>
+    <div class="voies" id="voies"><p class="surtitre">Trois façons de nous joindre</p>
+      <p class="voies-intro">Vous n’avez pas à fixer de rendez-vous&nbsp;: vous pouvez simplement nous exposer votre problématique.</p>
+      <ul>
+        <li id="voie-agenda"><h2 class="petit-titre">Prendre rendez-vous</h2><p>Choisissez un créneau dans l’agenda d’un associé.</p>
+          <a class="lien-fleche" id="agenda-lien" href="#" hidden>Choisir un créneau →</a><p class="discret" id="agenda-attente">La réservation d’un créneau sera proposée ici.</p></li>
+        <li id="voie-formulaire"><h2 class="petit-titre">Nous écrire ici</h2><p>Exposez votre situation avec le formulaire ci-dessous.</p><a class="lien-fleche" href="#formulaire">Remplir le formulaire →</a></li>
+        <li id="voie-courriel"><h2 class="petit-titre">Nous écrire par courriel</h2><p>Votre message arrive directement chez les associés.</p>
+          <a class="lien-fleche" id="courriel-lien" href="#" hidden>Écrire un courriel →</a><p class="discret" id="courriel-attente">L’adresse de contact sera indiquée ici.</p></li>
+      </ul></div>
+    <form id="formulaire" novalidate>
+      <fieldset class="sujets"><legend>Votre sujet <span>(facultatif)</span></legend><div class="chips"><label class="chip"><input type="radio" name="sujet" value="strategie-parc"><span>Stratégie et évolution du parc immobilier</span></label><label class="chip"><input type="radio" name="sujet" value="environnement-de-travail"><span>Environnement de travail</span></label><label class="chip"><input type="radio" name="sujet" value="pilotage-projets"><span>Pilotage de projets immobiliers</span></label><label class="chip"><input type="radio" name="sujet" value="direction-externalisee"><span>Direction immobilière externalisée</span></label><label class="chip"><input type="radio" name="sujet" value="associe-yann"><span>Échanger avec Yann Le Boru</span></label><label class="chip"><input type="radio" name="sujet" value="associe-thomas"><span>Échanger avec Thomas Yzerd</span></label><label class="chip"><input type="radio" name="sujet" value="autre"><span>Je ne sais pas encore</span></label></div></fieldset>
+      <div class="champs">
+        <div><label for="prenom">Prénom</label><input id="prenom" name="prenom" autocomplete="given-name" required aria-describedby="e-prenom"><p class="erreur" id="e-prenom"></p></div>
+        <div><label for="nom">Nom</label><input id="nom" name="nom" autocomplete="family-name" required aria-describedby="e-nom"><p class="erreur" id="e-nom"></p></div>
+        <div><label for="societe">Entreprise</label><input id="societe" name="societe" autocomplete="organization" required aria-describedby="e-societe"><p class="erreur" id="e-societe"></p></div>
+        <div><label for="courriel">Courriel professionnel</label><input id="courriel" name="courriel" type="email" autocomplete="email" required aria-describedby="e-courriel"><p class="erreur" id="e-courriel"></p></div>
+        <div><label for="tel">Téléphone <span>(facultatif)</span></label><input id="tel" name="tel" type="tel" autocomplete="tel"></div>
+      </div>
+      <fieldset class="sujets"><legend>Mode d’échange souhaité <span>(facultatif)</span></legend><div class="chips"><label class="chip"><input type="radio" name="mode" value="visio"><span>Visioconférence</span></label><label class="chip"><input type="radio" name="mode" value="tel"><span>Téléphone</span></label><label class="chip"><input type="radio" name="mode" value="rencontre"><span>Rencontre</span></label><label class="chip"><input type="radio" name="mode" value="peu" checked><span>Peu importe</span></label></div></fieldset>
+      <div><label for="enjeu">Votre enjeu <span>(facultatif)</span></label><textarea id="enjeu" name="enjeu" rows="4" aria-describedby="aide-enjeu"></textarea>
+        <p class="discret" id="aide-enjeu">Par exemple&nbsp;: un bail à renégocier, un siège à déplacer, un parc à auditer. Merci de ne pas joindre de données confidentielles.</p></div>
+      <div class="pot" aria-hidden="true"><label for="site-web">Ne pas remplir</label><input id="site-web" name="site-web" tabindex="-1" autocomplete="off"></div>
+      <p class="erreur statut" id="statut" role="alert"></p>
+      <button class="bouton" type="submit" id="envoi">Demander un échange <svg viewBox="0 0 26 12" aria-hidden="true"><path d="M0 6h24M19 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+      <p class="discret">Vos informations servent uniquement à vous répondre. <a href="confidentialite.html">Politique de confidentialité</a>.</p>
+    </form>
+    <div class="confirmation" id="confirmation" hidden tabindex="-1">
+      <h2 id="conf-titre">Simulation réussie&nbsp;: <em>rien n’a été envoyé.</em></h2>
+      <p id="conf-texte">En service, un associé reviendrait personnellement vers vous.</p>
+      <p><a class="lien-fleche" href="index.html">Retour à l’accueil →</a></p>
+    </div>
+    <hr class="filet">
+    <p class="surtitre">Vous préférez écrire&nbsp;?</p>
+    <p>L’adresse de contact sera indiquée ici.</p>
+  </div>
+</div></section>
+<script>
+(function(){var cfg=window.PU_CONFIG||{},f=document.getElementById('formulaire'),c=document.getElementById('confirmation'),st=document.getElementById('statut'),bt=document.getElementById('envoi'),ouvert=Date.now();
+var sur=function(u){return typeof u==='string'&&(/^https:\/\//.test(u)||/^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?\//.test(u))?u:'';};
+var endpoint=sur(cfg.contactEndpoint),agenda=/^https:\/\//.test(cfg.agendaUrl||'')?cfg.agendaUrl:'',courriel=/^[^\s@<>"']+@[^\s@<>"']+\.[^\s@<>"']+$/.test(cfg.contactEmail||'')?cfg.contactEmail:'';
+if(endpoint)document.getElementById('simulation').hidden=true;
+if(agenda){var la=document.getElementById('agenda-lien');la.href=agenda;la.hidden=false;la.rel='noopener';document.getElementById('agenda-attente').hidden=true;}
+if(courriel){var lc=document.getElementById('courriel-lien');lc.href='mailto:'+courriel+'?subject='+encodeURIComponent('Prise de contact via le site');lc.hidden=false;document.getElementById('courriel-attente').hidden=true;}
+var cle=(window.crypto&&crypto.randomUUID)?crypto.randomUUID():String(Date.now())+Math.random().toString(16).slice(2);
+var q=new URLSearchParams(location.search).get('sujet');if(q){var r=f.querySelector('input[name=sujet][value="'+q.replace(/[^a-z-]/g,'')+'"]');if(r)r.checked=true;}
+var re=/^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+var regles={prenom:function(v){return v.trim()?'':'Indiquez votre prénom.'},nom:function(v){return v.trim()?'':'Indiquez votre nom.'},societe:function(v){return v.trim()?'':'Indiquez votre entreprise.'},courriel:function(v){return re.test(v.trim())?'':'Indiquez un courriel valide, par exemple prenom.nom@entreprise.fr.'}};
+function fini(reel,ref){f.hidden=true;c.hidden=false;document.getElementById('voies').hidden=true;if(reel){document.getElementById('conf-titre').innerHTML='Votre demande a bien été <em>transmise.</em>';
+ var t=document.getElementById('conf-texte');t.textContent='Votre demande nous est bien parvenue. L’un de nos associés reviendra personnellement vers vous dans les meilleurs délais.';
+ var n=document.createElement('p');n.className='discret';n.id='conf-ref';n.textContent=(ref?'Référence\u00a0: '+ref+'. ':'')+'Un message de confirmation vous est adressé par courriel\u00a0; pensez à vérifier vos courriers indésirables.';t.after(n);
+ if(agenda){var a=document.createElement('a');a.className='lien-fleche';a.href=agenda;a.rel='noopener';a.textContent='Si vous préférez, choisissez un créneau →';n.after(a);}}c.focus();}
+f.addEventListener('submit',function(ev){ev.preventDefault();st.textContent='';var premier=null;
+Object.keys(regles).forEach(function(k){var i=f.elements[k],m=regles[k](i.value);document.getElementById('e-'+k).textContent=m;i.setAttribute('aria-invalid',m?'true':'false');if(m&&!premier)premier=i;});
+if(premier){premier.focus();return;}
+if(!endpoint){fini(false);return;}
+var d={prenom:f.elements.prenom.value.trim(),nom:f.elements.nom.value.trim(),societe:f.elements.societe.value.trim(),courriel:f.elements.courriel.value.trim(),tel:f.elements.tel.value.trim(),
+ sujet:(f.querySelector('input[name=sujet]:checked')||{}).value||'',mode:(f.querySelector('input[name=mode]:checked')||{}).value||'',enjeu:f.elements.enjeu.value.trim(),page:location.pathname.split('/').pop(),
+ cle:cle,ouvertLe:ouvert,'site-web':f.elements['site-web'].value};
+bt.disabled=true;bt.setAttribute('aria-busy','true');
+fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)}).then(function(r){return r.json().catch(function(){return {};}).then(function(j){if(!r.ok||!j.ok)throw new Error(r.status===429?'limite':'http');fini(true,j.reference);});})
+ .catch(function(e){st.textContent=(e.message==='limite'?'Trop de demandes en peu de temps. Réessayez dans un moment.':'Votre demande n’a pas pu être transmise. Vos informations sont conservées\u00a0: vous pouvez réessayer.')+(courriel?' Vous pouvez aussi nous écrire à '+courriel+'.':'');
+ bt.disabled=false;bt.removeAttribute('aria-busy');});});})();
+</script>
+</main>
+<footer class="pied sur-sapin">
+  <div class="cadre">
+    <div><a class="logo" href="index.html">Pierre &amp; Usage</a><p style="margin-top:22px;max-width:26em">Conseil en immobilier d’entreprise, pour les entreprises multisites et celles qui le deviennent.</p></div>
+    <div><p class="surtitre">Expertises</p><ul><li><a href="strategie-parc.html">Stratégie et évolution du parc immobilier</a></li><li><a href="environnement-de-travail.html">Environnement de travail</a></li><li><a href="pilotage-projets.html">Pilotage de projets immobiliers</a></li><li><a href="direction-externalisee.html">Direction immobilière externalisée</a></li></ul></div>
+    <div><p class="surtitre">Le cabinet</p><ul>
+      <li><a href="methode.html">Méthode et livrables</a></li><li><a href="associes.html">Les associés</a></li><li><a href="ressources.html">Ressources</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    <p class="mentions"><a href="mentions-legales.html">Mentions légales</a> · <a href="confidentialite.html">Confidentialité</a></p>
+  </div>
+</footer>
+
+<script src="site-config.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
