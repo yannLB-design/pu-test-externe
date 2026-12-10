@@ -413,6 +413,7 @@ fieldset{border:0;margin:0;padding:0;min-width:0}
 .agenda-direct .discret{margin:16px 0 0}
 .confirmation .bouton{margin:0 0 18px}
 .pied .mentions a{color:var(--ivoire);text-decoration:underline;display:inline-block;padding:3px 0}
+@media(max-width:760px){.pied .mentions a{padding:13px 4px;margin:-10px -4px}}
 .texte-legal{max-width:60em}
 .texte-legal h2{font-size:clamp(26px,2.6vw,36px);line-height:1.1;margin:clamp(28px,3.4vw,44px) 0 12px}
 .texte-legal p{max-width:46em}
@@ -444,3 +445,147 @@ fieldset{border:0;margin:0;padding:0;min-width:0}
 .voies [hidden]{display:none!important}
 @media (max-width:1023px){.voies ul{grid-template-columns:1fr}.voies li,.voies li+li{padding:16px 0;border-left:0}}
 .contact-form [hidden]{display:none!important}
+#contenu:focus{outline:none}
+
+/* ======================= Revue PC du 10 décembre =======================
+   Écran ordinateur uniquement (≥ 1024 px) : mobile et tablette inchangés.
+   1. Échelle typographique (3e réglage, équilibre entre la V0.8 et la 1re passe) : H1 ≤ 68 px, H2 ≤ 48 px, sous-titres 22–32 px, corps 16–18 px, grands chiffres ≤ 128 px.
+   2. Rythme : espaces verticaux resserrés mais respirations conservées avant les sections clés.
+   3. Domaines : chaque page d'expertise (classe d1 à d4) a sa composition, son fond et sa bande de conclusion. Palette inchangée.   */
+@media (min-width:1024px){
+  /* --- 1. Typographie */
+  h2{font-size:clamp(32px,3.2vw,48px);line-height:1.1;text-wrap:balance}
+  h3{font-size:clamp(22px,2vw,30px);line-height:1.18}
+  h1,.enonce,.revient,.bande-legende,.vide .serif{text-wrap:balance}
+  p,dd,li{text-wrap:pretty}
+  .hero{min-height:max(560px,min(80vh,700px))}
+  .hero>.cadre{padding-top:124px;padding-bottom:clamp(36px,6vh,60px)}
+  .hero h1{font-size:clamp(44px,4.8vw,68px);line-height:1.04}
+  .hero h1 em{display:inline}
+  .cible{font-size:20px;margin:26px 0 28px}
+  .hero-photo .legende{padding:22px 30px 22px 26px;font-size:11px;bottom:clamp(36px,6vh,60px)}
+  .enonce{font-size:clamp(28px,3vw,44px);line-height:1.16;max-width:24em}
+  .exp-liste h3{font-size:clamp(24px,2.2vw,32px);margin-bottom:10px}
+  .exp-liste .portee{font-size:18px;margin-top:8px}
+  .exp-liste>li{padding:20px 0 22px}
+  .bande-legende{font-size:clamp(28px,3.2vw,48px);line-height:1.1}
+  .chiffre{font-size:clamp(72px,8.6vw,128px);margin-bottom:20px}
+  .chiffres li.petit .chiffre{font-size:clamp(44px,5vw,72px);margin-bottom:clamp(18px,3vw,46px)}
+  .chiffres li{padding-top:20px}
+  .contexte-chiffres{font-size:16px;margin-top:clamp(24px,2.6vw,36px)}
+  .etape h3{font-size:clamp(24px,2.2vw,32px)}
+  .nom{font-size:clamp(30px,3vw,44px)}
+  .relance h2{font-size:clamp(32px,3.4vw,50px);max-width:18em}
+  .ouv h1{font-size:clamp(40px,4.4vw,64px);line-height:1.04;margin-bottom:clamp(18px,2vw,28px);max-width:14em}
+  .chapeau{font-size:clamp(17px,1.35vw,19px);margin-bottom:clamp(20px,2.2vw,30px)}
+  .enjeux p{font-size:clamp(20px,1.8vw,26px);line-height:1.26}
+  .presta dt{font-size:clamp(23px,2vw,29px);margin-bottom:8px}
+  .revient{font-size:clamp(26px,2.6vw,38px);line-height:1.16}
+  .autres-exp .serif{font-size:clamp(21px,1.9vw,27px)}
+  .livrables h3{font-size:clamp(21px,1.9vw,26px)}
+  .fiche h2{font-size:clamp(34px,3.4vw,52px)}
+  .ensemble h2{font-size:clamp(28px,2.8vw,40px)}
+  .vide .serif{font-size:clamp(24px,2.2vw,32px)}
+  .discret{font-size:15px}
+  .puces li,.presta dd,.exp-liste p{font-size:16px}
+
+  .nav a{white-space:nowrap}
+  .nav{gap:clamp(18px,2vw,34px)}
+  .entete .cadre{gap:clamp(18px,2.4vw,34px)}
+
+  /* --- 2. Rythme */
+  .section{padding-top:clamp(44px,5vw,72px);padding-bottom:clamp(24px,3.2vw,44px)}
+  .enonce-bloc{padding-top:clamp(52px,6vw,92px);padding-bottom:clamp(20px,3vw,40px)}
+  .exp-tete{margin-bottom:clamp(22px,3vw,42px)}
+  .bande{padding-top:clamp(24px,3.2vw,48px);padding-bottom:clamp(24px,3.2vw,48px)}
+  .bande-photo{height:clamp(220px,34vh,340px)}
+  .chiffres-bloc{padding:clamp(52px,6vw,88px) 0 clamp(40px,4.4vw,64px)}
+  .methode-tete{margin-bottom:clamp(24px,3.4vw,48px)}
+  .relance{padding-top:clamp(44px,5vw,76px);padding-bottom:clamp(48px,5vw,72px)}
+  .ouv{padding-top:calc(var(--h-entete) + clamp(32px,4vw,60px));padding-bottom:clamp(28px,3.4vw,50px)}
+  .tete-bloc{margin-bottom:clamp(22px,3vw,40px)}
+  .enjeux li{padding:clamp(16px,1.8vw,26px) 0 clamp(20px,2.2vw,30px)}
+  .presta dl>div{padding:clamp(16px,1.8vw,24px) 0 clamp(18px,2vw,26px)}
+  .revient-bloc{margin-top:clamp(24px,3.2vw,44px);padding:clamp(48px,5.6vw,80px) 0}
+  .puces li{padding:10px 0 10px 28px}
+  .outil{margin-top:clamp(20px,2.2vw,30px);padding:clamp(18px,2vw,28px)}
+}
+
+/* --- 3. Identité de chaque domaine (≥ 1024 px). Fonds teintés : mêmes familles que la palette (ivoire, sapin, terracotta). */
+@media (min-width:1024px){
+  
+  /* 01 Stratégie : ouverture classique, portrait à droite ; enjeux en 2 × 2 ; prestations titre fixe à gauche ; conclusion sapin */
+  .d1 .ouv-grille{grid-template-columns:minmax(0,7fr) minmax(0,4fr)}
+
+  /* 02 Environnement : ouverture sur fond teinté, photo à gauche en carré ; enjeux sur une ligne ; prestations en deux colonnes ; conclusion terracotta */
+  .d2 .ouv{background:var(--bande);padding-bottom:clamp(28px,3.4vw,48px)}
+  .d2 .ouv-grille{grid-template-columns:minmax(0,5fr) minmax(0,6fr)}
+  .d2 .ouv-grille .ph{order:-1;--r:1/1!important}
+  .d2 .enjeux{grid-template-columns:repeat(4,minmax(0,1fr));gap:0 clamp(20px,2.4vw,36px)}
+  .d2 .enjeux li{grid-template-columns:1fr;gap:10px 0}
+  .d2 .enjeux .n{padding-top:0}
+  .d2 .presta{grid-template-columns:1fr;gap:20px}
+  .d2 .presta-titre{position:static}
+  .d2 .presta dl{display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(30px,5vw,80px)}
+  .d2 .presta dl>div:last-child{border-bottom:0}
+  .d2 .presta dl>div:nth-last-child(2):nth-child(odd){border-bottom:0}
+
+  /* 03 Pilotage : ouverture sapin, photo qui déborde à droite ; enjeux en colonnes à filet épais ; prestations en lignes titre / texte ; conclusion claire */
+  .d3 .ouv{background:var(--sapin);color:var(--ivoire);padding-bottom:0;overflow:hidden}
+  .d3 .ouv-grille{grid-template-columns:minmax(0,6fr) minmax(0,6fr);align-items:stretch;gap:clamp(30px,4vw,64px)}
+  .d3 .ouv-texte{align-self:center;padding-bottom:clamp(32px,4vw,56px)}
+  .d3 .fil{color:var(--sur-sapin)}
+  .d3 .fil a{border-bottom-color:var(--filet-clair)}
+  .d3 .ouv h1 em{color:var(--sur-sapin)}
+  .d3 .lien-fleche{border-bottom-color:var(--filet-clair)}
+  .d3 .ouv-grille .ph{--r:4/3!important;margin-right:calc(-1 * var(--marge));align-self:end;aspect-ratio:auto;height:100%;min-height:340px;background:#1d342b}
+  .d3 .enjeux{grid-template-columns:repeat(4,minmax(0,1fr));gap:0 clamp(20px,2.4vw,36px)}
+  .d3 .enjeux li{grid-template-columns:1fr;gap:10px 0;border-top:3px solid var(--sapin)}
+  .d3 .enjeux .n{padding-top:0}
+  .d3 .presta{grid-template-columns:1fr;gap:16px}
+  .d3 .presta-titre{position:static}
+  .d3 .presta dl>div{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:0 clamp(30px,5vw,90px);align-items:baseline}
+  .d3 .presta dt{margin:0}
+
+  /* 04 Direction externalisée : titre en tête, photo panoramique pleine largeur ; enjeux en liste ; prestations titre à droite ; conclusion sapin */
+  .d4 .ouv-grille{grid-template-columns:1fr;gap:clamp(20px,2.4vw,32px);align-items:start}
+  .d4 .ouv-texte{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:0 clamp(30px,5vw,90px);align-items:end}
+  .d4 .ouv-texte>.fil,.d4 .ouv-texte>h1{grid-column:1}
+  .d4 .ouv-texte>.chapeau{grid-column:2;grid-row:1/3;margin:0;align-self:end}
+  .d4 .ouv-texte>.ouv-actions{grid-column:1/-1;margin-top:clamp(14px,1.8vw,22px)}
+  .d4 .ouv-grille .ph{--r:21/7!important;order:2}
+  .d4 .enjeux{grid-template-columns:1fr}
+  .d4 .enjeux li{grid-template-columns:60px minmax(0,1fr)}
+  .d4 .enjeux p{max-width:38em}
+  .d4 .presta{grid-template-columns:minmax(0,8fr) minmax(0,4fr)}
+  .d4 .presta-titre{order:2}
+}
+
+/* ======================= Rythme de défilement (revue du 10 décembre, 3e réglage) =======================
+   Principe : trois fonds seulement (ivoire, ivoire chaud, sapin) en alternance, SANS filet de section (les filets restent à l'intérieur des listes).
+   Écran ≥ 1024 px. */
+@media (min-width:1024px){
+  :root{--bande:#EEE8DA;--filet:rgba(23,25,22,.14)}
+  .bande-fond,
+  .section.exp,
+  .section.associes,
+  .section.presta,
+  .d4 section[aria-labelledby="t-enjeux"],
+  .d4 .deux-col{background:var(--bande);box-shadow:0 0 0 100vmax var(--bande);clip-path:inset(0 -100vmax)}
+  .d4 .presta{background:none;box-shadow:none;clip-path:none}
+  .d2 .deux-col,.d1 .deux-col,.d3 .deux-col{background:none}
+  .section.associes .portrait,.section.associes .portrait .monogramme{background:var(--ivoire)}
+  .exp-cadre{background:var(--ivoire)}
+  .deux-col .surtitre,.petit-titre{color:var(--sapin);font-weight:600}
+  /* respirations ciblées : entre l'ouverture et le premier contenu, et avant chaque bande */
+  .ouv+.section{margin-top:clamp(16px,2.4vw,36px)}
+  .section.associes,.section.presta,.section.exp{padding-top:clamp(52px,6vw,88px);padding-bottom:clamp(44px,5vw,72px)}
+  .relance{margin-top:clamp(8px,1.4vw,20px)}
+}
+
+/* Version B actée par Yann le 10 décembre 2026 : titre d'accueil à 63 px, grands chiffres à 100 px (PC uniquement) */
+@media (min-width:1024px){
+  .hero h1{font-size:clamp(42px,4.4vw,63px)}
+  .chiffre{font-size:clamp(64px,7vw,100px)}
+  .chiffres li.petit .chiffre{font-size:clamp(40px,4.4vw,64px)}
+}
