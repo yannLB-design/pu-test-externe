@@ -589,3 +589,20 @@ fieldset{border:0;margin:0;padding:0;min-width:0}
   .chiffre{font-size:clamp(64px,7vw,100px)}
   .chiffres li.petit .chiffre{font-size:clamp(40px,4.4vw,64px)}
 }
+
+/* ===== Intégration éditoriale du 11 décembre 2026 : ajouts uniquement, aucune règle validée n'est modifiée ===== */
+.repere{color:var(--terra-fonce)}
+.resume{margin:14px 0 0;max-width:38em;font-size:15px;line-height:1.55;color:var(--gris)}
+.resume span{font:500 11px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--encre);margin-right:.8em}
+.resume+.resume{margin-top:8px}
+.relance-texte{flex:1 1 30em;min-width:0}
+.relance-texte p{margin:22px 0 0;max-width:33em;font-size:18px;line-height:1.55}
+.relance-action{display:flex;flex-direction:column;align-items:flex-start;gap:16px;flex:0 1 auto}
+.relance-action .discret{margin:0;max-width:21em}
+.infos-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ensemble p:not(.surtitre)+p{margin-top:16px}
+.total{font-weight:600}
+@media (max-width:1023px){.infos-2{grid-template-columns:1fr}.relance-action{width:100%}}
+.associes-intro .bouton{line-height:1.25;padding:17px 32px}
+.resume~.ouv-actions{margin-top:30px}
+@media (max-width:640px){.bouton{line-height:1.25}.repere{font-size:11px;letter-spacing:.16em}}
